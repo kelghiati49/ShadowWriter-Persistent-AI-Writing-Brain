@@ -1,0 +1,14 @@
+Sample 1:
+Hello, I'm looking for a skilled person in developing AI writing system.
+
+I want it to accumulate the previous experience, so then once I fine-tune it to certain point, it would just do the same exact thing. MEANING - now I can do exactly that with Claude, BUT in one CHAT only - meaning, everytime I start a NEW chat, the context dissapear and I have to explain it everything from scratch, while we already fine-tuned everything in that long chat.
+
+My idea is this - as I generate more and more content with AI, I want it to shape and remember stuff in a way that I don't need to begin everytime from scratch in a new window and pasting references, and fine-tuning the voice/style/tone/helpfulness levels I exactly need.
+
+Important - I DON'T ask for a custom AI writing system that will spit out articles in minutes, but instead I would do manual research for every item for the article, give it instructions to write about, BUT then I expect it to LOCK IT OUT, meaning it would NOT god back, and would remember the previous instructions, and not go off-road and always surprise me in somemething.
+
+I tried custom GPT but I didn't really find it work for me.. 
+
+So I expect it as I write more to shape itself into more and more mature "AI brain" where it just not make the same stupid mistakes again, and can actually write really well, so then when I'm starting new article from scratch, it actually get the voice, tone, style, helpfulness levels, and know exactly what I need, so I would just give it article instructions and it would write the content I need.
+
+Important - I set price of $100 as a placeholder, you can give me your offer.
