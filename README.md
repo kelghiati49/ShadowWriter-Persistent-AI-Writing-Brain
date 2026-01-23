@@ -1,5 +1,5 @@
 # ShadowWriter
-
+![Aperçu du projet](shadow-writer.gif)  
 An AI writing system that remembers your style, tone, and writing behavior across sessions.
 
 Unlike normal chat-based AI, this system builds a persistent "brain" that evolves over time and allows the user to control exactly what the AI learns.
